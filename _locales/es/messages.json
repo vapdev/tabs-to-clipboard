@@ -1,0 +1,34 @@
+{
+  "extName": {
+    "message": "Gestor de Enlaces de Pestañas",
+    "description": "Nombre de la extensión"
+  },
+  "extDescription": {
+    "message": "Copia los enlaces de las pestañas abiertas y los reabre en otro perfil.",
+    "description": "Descripción de la extensión"
+  },
+  "copyTabsButton": {
+    "message": "Copiar enlaces de pestañas",
+    "description": "Texto del botón para copiar enlaces de pestañas"
+  },
+  "reopenLinksButton": {
+    "message": "Reabrir enlaces",
+    "description": "Texto del botón para reabrir enlaces"
+  },
+  "linksCopied": {
+    "message": "¡Enlaces copiados!",
+    "description": "Mensaje de éxito cuando se copian los enlaces"
+  },
+  "linksReopened": {
+    "message": "¡Enlaces reabiertos!",
+    "description": "Mensaje de éxito cuando se reabren los enlaces"
+  },
+  "pasteLinksFirst": {
+    "message": "¡Pega los enlaces primero!",
+    "description": "Mensaje de error cuando no hay enlaces para reabrir"
+  },
+  "textareaPlaceholder": {
+    "message": "Pega los enlaces aquí para reabrir...",
+    "description": "Texto de marcador de posición para el textarea"
+  }
+}

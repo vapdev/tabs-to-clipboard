@@ -1,0 +1,34 @@
+{
+  "extName": {
+    "message": "Tab Links Manager",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Copies open tab links and reopens them in another profile.",
+    "description": "Extension description"
+  },
+  "copyTabsButton": {
+    "message": "Copy tab links",
+    "description": "Button text to copy tab links"
+  },
+  "reopenLinksButton": {
+    "message": "Reopen links",
+    "description": "Button text to reopen links"
+  },
+  "linksCopied": {
+    "message": "Links copied!",
+    "description": "Success message when links are copied"
+  },
+  "linksReopened": {
+    "message": "Links reopened!",
+    "description": "Success message when links are reopened"
+  },
+  "pasteLinksFirst": {
+    "message": "Paste the links first!",
+    "description": "Error message when there are no links to reopen"
+  },
+  "textareaPlaceholder": {
+    "message": "Paste links here to reopen...",
+    "description": "Placeholder text for textarea"
+  }
+}

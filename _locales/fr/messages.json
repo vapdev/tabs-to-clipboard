@@ -1,0 +1,34 @@
+{
+  "extName": {
+    "message": "Gestionnaire de Liens d'Onglets",
+    "description": "Nom de l'extension"
+  },
+  "extDescription": {
+    "message": "Copie les liens des onglets ouverts et les rouvre dans un autre profil.",
+    "description": "Description de l'extension"
+  },
+  "copyTabsButton": {
+    "message": "Copier les liens des onglets",
+    "description": "Texte du bouton pour copier les liens des onglets"
+  },
+  "reopenLinksButton": {
+    "message": "Rouvrir les liens",
+    "description": "Texte du bouton pour rouvrir les liens"
+  },
+  "linksCopied": {
+    "message": "Liens copiés !",
+    "description": "Message de succès quand les liens sont copiés"
+  },
+  "linksReopened": {
+    "message": "Liens rouverts !",
+    "description": "Message de succès quand les liens sont rouverts"
+  },
+  "pasteLinksFirst": {
+    "message": "Collez d'abord les liens !",
+    "description": "Message d'erreur quand il n'y a pas de liens à rouvrir"
+  },
+  "textareaPlaceholder": {
+    "message": "Collez les liens ici pour rouvrir...",
+    "description": "Texte d'espace réservé pour le textarea"
+  }
+}

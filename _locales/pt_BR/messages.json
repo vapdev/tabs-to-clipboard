@@ -1,0 +1,34 @@
+{
+  "extName": {
+    "message": "Gerenciar Links das Abas",
+    "description": "Nome da extensão"
+  },
+  "extDescription": {
+    "message": "Copia os links das abas abertas e reabre em outro perfil.",
+    "description": "Descrição da extensão"
+  },
+  "copyTabsButton": {
+    "message": "Copiar links das abas",
+    "description": "Texto do botão para copiar links das abas"
+  },
+  "reopenLinksButton": {
+    "message": "Reabrir links",
+    "description": "Texto do botão para reabrir links"
+  },
+  "linksCopied": {
+    "message": "Links copiados!",
+    "description": "Mensagem de sucesso quando links são copiados"
+  },
+  "linksReopened": {
+    "message": "Links reabertos!",
+    "description": "Mensagem de sucesso quando links são reabertos"
+  },
+  "pasteLinksFirst": {
+    "message": "Cole os links antes!",
+    "description": "Mensagem de erro quando não há links para reabrir"
+  },
+  "textareaPlaceholder": {
+    "message": "Cole os links aqui para reabrir...",
+    "description": "Texto de placeholder para a textarea"
+  }
+}
